@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Raphael Carvalho Rodrigues - Desenvolvimento de Software" width="100%" />
+  <img src="banner.png" alt="Raphael Carvalho Rodrigues - Desenvolvimento de Software" width="100%" />
 </div>
 
 ## 🎓 Formação acadêmica

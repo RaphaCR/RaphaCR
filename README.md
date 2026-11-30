@@ -26,3 +26,16 @@
 </div>
 
 <p align="center"><sub>Outras tecnologias: JavaFX.</sub></p>
+
+## 📫 Contato
+<div align="center">
+  <a href="mailto:raphael.rodrigues2064@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Fale%20comigo-6B4634?style=for-the-badge&amp;logo=gmail&amp;logoColor=F4D6A5" alt="E-mail" />
+  </a>
+  <a href="https://www.linkedin.com/in/raphael-carvalho-rodrigues-872848201/">
+    <img src="https://img.shields.io/badge/LinkedIn-Meu%20perfil-6B4634?style=for-the-badge&amp;logo=linkedin&amp;logoColor=F4D6A5" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/RaphaCR">
+    <img src="https://img.shields.io/badge/GitHub-RaphaCR-6B4634?style=for-the-badge&amp;logo=github&amp;logoColor=F4D6A5" alt="GitHub" />
+  </a>
+</div>

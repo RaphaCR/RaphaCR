@@ -17,7 +17,7 @@
 <div align="center">
   <h3>Front-end</h3>
   <img src="https://skillicons.dev/icons?i=html,css,js,react&amp;theme=dark" alt="HTML, CSS, JavaScript e React" height="50" />
-  <h3>Back-end e linguagens</h3>
+  <h3>Back-end</h3>
   <img src="https://skillicons.dev/icons?i=cs,dotnet,java,py&amp;theme=dark" alt="C#, .NET, Java e Python" height="50" />
   <h3>Banco de dados</h3>
   <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" alt="MySQL" height="50" />

@@ -1,12 +1,12 @@
 <div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Raphael Carvalho Rodrigues, desenvolvimento de software" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg"><img src="banner-light.svg" alt="Raphael Carvalho Rodrigues, desenvolvimento de software" width="100%"></picture>
 </div>
 
 Sou de Blumenau (SC) e estudo Ciência da Computação. Comecei como estagiário de desenvolvimento em C# e .NET, passei mais de 5 anos em suporte e infraestrutura de TI e hoje construo aplicações web com Java e Spring Boot.
 
 <p>
-  <a href="mailto:raphael.rodrigues2064@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" alt="E-mail" height="40"></picture></a>
-  <a href="https://www.linkedin.com/in/raphael-carvalho-rodrigues-872848201/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
+  <a href="mailto:raphael.rodrigues2064@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="email-dark.svg"><img src="email-light.svg" alt="E-mail" height="40"></picture></a>
+  <a href="https://www.linkedin.com/in/raphael-carvalho-rodrigues-872848201/"><picture><source media="(prefers-color-scheme: dark)" srcset="linkedin-dark.svg"><img src="linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
 </p>
 
 ## Tecnologias
@@ -53,7 +53,7 @@ Sou de Blumenau (SC) e estudo Ciência da Computação. Comecei como estagiário
 ## Projetos
 
 <a href="https://github.com/RaphaCR/plataforma-psicologos">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/plataforma-psicologos-dark.svg"><img src="assets/plataforma-psicologos-light.svg" alt="Plataforma de Psicólogos: pacientes, prontuários e agenda em um só lugar" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="plataforma-psicologos-dark.svg"><img src="plataforma-psicologos-light.svg" alt="Plataforma de Psicólogos: pacientes, prontuários e agenda em um só lugar" width="100%"></picture>
 </a>
 
 **[Plataforma de Psicólogos](https://github.com/RaphaCR/plataforma-psicologos)** · Java 21, Spring Boot 4, PostgreSQL · em desenvolvimento
@@ -65,7 +65,7 @@ Sou de Blumenau (SC) e estudo Ciência da Computação. Comecei como estagiário
 <br>
 
 <a href="https://github.com/RaphaCR/bolsa-familia-csv-analyzer">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/bolsa-familia-dark.svg"><img src="assets/bolsa-familia-light.svg" alt="Bolsa Família CSV Analyzer: busca em arquivos enormes do Portal da Transparência" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="bolsa-familia-dark.svg"><img src="bolsa-familia-light.svg" alt="Bolsa Família CSV Analyzer: busca em arquivos enormes do Portal da Transparência" width="100%"></picture>
 </a>
 
 **[Bolsa Família CSV Analyzer](https://github.com/RaphaCR/bolsa-familia-csv-analyzer)** · Java, aplicativo desktop · projeto da faculdade
